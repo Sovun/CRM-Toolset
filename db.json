@@ -1,0 +1,24 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Alice Johnson",
+      "email": "alice@techcorp.com",
+      "phone": "+1 555 0101",
+      "company": "TechCorp",
+      "role": "CTO",
+      "createdAt": "2026-01-11T23:42:31.000Z"
+    },
+    {
+      "id": "2",
+      "name": "Bob Smith",
+      "email": "bob@marketing.io",
+      "phone": "+1 555 0202",
+      "company": "Marketing.io",
+      "role": "Director",
+      "createdAt": "2026-01-11T23:42:31.000Z"
+    }
+  ],
+  "deals": [],
+  "tasks": []
+}
